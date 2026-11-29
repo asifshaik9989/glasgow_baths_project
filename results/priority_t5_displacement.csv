@@ -1,0 +1,3 @@
+sample,n_rows,n_openings,mean_within_comparison_spearman_rho,permutation_p_two_sided,mean_relative_change_pct_by_band
+"opening year only (9 openings: 1902, 1904, 1907, 1910, 1914, 1916, 1917, 1925, 1927; 9 comparisons)",145,9,0.025,0.7728,under 2 km: 4.5 (n=43) | 2 to 4 km: 1.6 (n=71) | over 4 km: -0.9 (n=31)
+"opening year and next year, overlapping (9 openings: 1902, 1904, 1907, 1910, 1914, 1916, 1917, 1925, 1927; 18 comparisons)",290,9,-0.023,0.7119,under 2 km: 4.6 (n=86) | 2 to 4 km: 1.4 (n=142) | over 4 km: -0.8 (n=62)

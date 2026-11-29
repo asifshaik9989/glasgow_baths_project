@@ -1,0 +1,5 @@
+series,war,baseline_year,lowest_year,lowest_pct_of_baseline_year,lowest_pct_of_4yr_mean,first_year_at_or_above_baseline,path_pct_of_baseline
+Bathers,WWII,1939,1940,66.8,66.8,1945.0,1940:66.8 1941:70.4 1942:83.7 1943:89.7 1944:94.8 1945:101.7
+Washers,WWII,1939,1942,91.0,97.1,1944.0,1940:93.7 1941:98.5 1942:91.0 1943:95.1 1944:101.7 1945:104.5
+Bathers,WWI,1914,1917,103.0,,,1915:107.9 1916:106.4 1917:103.0 1918:135.5 1919:143.7
+Washers,WWI,1914,1915,108.7,,,1915:108.7 1916:121.2 1917:124.7 1918:123.8 1919:114.3

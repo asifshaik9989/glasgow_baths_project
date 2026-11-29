@@ -1,0 +1,277 @@
+facility_a,facility_b,n_common_changes,r,p,n_partial,r_partial,p_partial
+Bain Square,Cowcaddens,1,,,1,,
+Bain Square,Cranstonhill,27,0.1836,0.3594,27,0.0389,0.8505
+Bain Square,Dalmarnock,24,0.0983,0.6476,24,-0.0566,0.7976
+Bain Square,Garngad,14,0.2496,0.3895,14,0.0268,0.9307
+Bain Square,Gorbals,27,0.0763,0.7054,27,-0.031,0.8804
+Bain Square,Govan (Central),3,,,3,,
+Bain Square,Govanhill,11,-0.0707,0.8364,11,-0.0146,0.968
+Bain Square,Greenhead,27,0.083,0.6808,27,-0.2433,0.2311
+Bain Square,Hutchesontown,27,0.2975,0.1318,27,-0.019,0.9267
+Bain Square,Kennedy Street,27,0.0223,0.912,27,-0.165,0.4206
+Bain Square,Kingston,12,0.2451,0.4426,12,0.1979,0.5596
+Bain Square,Kinning Park,18,-0.0272,0.9146,18,-0.0822,0.7538
+Bain Square,Maryhill,27,0.5715,0.0018,27,0.4025,0.0415
+Bain Square,Parkhead,21,0.1946,0.3978,21,-0.0606,0.7997
+Bain Square,Partick,14,0.2717,0.3474,14,0.0126,0.9675
+Bain Square,Pollokshaws,1,,,1,,
+Bain Square,Springbank,21,0.0297,0.8982,21,-0.2857,0.2221
+Bain Square,Springburn,27,0.2754,0.1644,27,0.0016,0.9936
+Bain Square,Stobcross,27,0.2613,0.1881,27,-0.0155,0.9403
+Bain Square,Townhead,27,0.1858,0.3536,27,-0.1348,0.5113
+Bain Square,Whiteinch,1,,,1,,
+Bain Square,Whitevale,26,0.2973,0.1402,26,0.0767,0.7155
+Bain Square,Woodside,27,0.2487,0.211,27,0.1347,0.5116
+Cowcaddens,Cranstonhill,1,,,1,,
+Cowcaddens,Dalmarnock,1,,,1,,
+Cowcaddens,Garngad,1,,,1,,
+Cowcaddens,Gorbals,1,,,1,,
+Cowcaddens,Govan (Central),1,,,1,,
+Cowcaddens,Govanhill,1,,,1,,
+Cowcaddens,Greenhead,1,,,1,,
+Cowcaddens,Hutchesontown,1,,,1,,
+Cowcaddens,Kennedy Street,1,,,1,,
+Cowcaddens,Kingston,1,,,1,,
+Cowcaddens,Kinning Park,1,,,1,,
+Cowcaddens,Maryhill,1,,,1,,
+Cowcaddens,Parkhead,1,,,1,,
+Cowcaddens,Partick,1,,,1,,
+Cowcaddens,Pollokshaws,1,,,1,,
+Cowcaddens,Springbank,1,,,1,,
+Cowcaddens,Springburn,1,,,1,,
+Cowcaddens,Stobcross,1,,,1,,
+Cowcaddens,Townhead,1,,,1,,
+Cowcaddens,Whiteinch,1,,,1,,
+Cowcaddens,Whitevale,1,,,1,,
+Cowcaddens,Woodside,1,,,1,,
+Cranstonhill,Dalmarnock,24,0.0549,0.799,24,-0.0129,0.9536
+Cranstonhill,Garngad,14,0.1153,0.6946,14,0.0432,0.8886
+Cranstonhill,Gorbals,28,-0.2903,0.134,28,-0.3139,0.1109
+Cranstonhill,Govan (Central),3,,,3,,
+Cranstonhill,Govanhill,11,0.2047,0.5459,11,0.2215,0.5385
+Cranstonhill,Greenhead,28,0.4282,0.023,28,0.4177,0.0302
+Cranstonhill,Hutchesontown,28,0.0015,0.9941,28,-0.0934,0.643
+Cranstonhill,Kennedy Street,28,-0.105,0.5948,28,-0.2019,0.3126
+Cranstonhill,Kingston,12,0.0824,0.7991,12,0.0684,0.8415
+Cranstonhill,Kinning Park,18,-0.0043,0.9865,18,-0.0189,0.9427
+Cranstonhill,Maryhill,28,-0.0865,0.6616,28,-0.2372,0.2336
+Cranstonhill,Parkhead,21,0.0842,0.7165,21,-0.0473,0.8431
+Cranstonhill,Partick,14,0.0506,0.8637,14,-0.0418,0.8922
+Cranstonhill,Pollokshaws,1,,,1,,
+Cranstonhill,Springbank,21,-0.122,0.5982,21,-0.2936,0.209
+Cranstonhill,Springburn,28,-0.0496,0.802,28,-0.1686,0.4007
+Cranstonhill,Stobcross,28,-0.3631,0.0576,28,-0.5532,0.0028
+Cranstonhill,Townhead,28,0.145,0.4616,28,0.094,0.6409
+Cranstonhill,Whiteinch,1,,,1,,
+Cranstonhill,Whitevale,26,0.0591,0.7741,26,-0.0519,0.8054
+Cranstonhill,Woodside,28,0.4132,0.0289,28,0.3937,0.0421
+Dalmarnock,Garngad,14,0.244,0.4005,14,0.0179,0.9538
+Dalmarnock,Gorbals,24,-0.1761,0.4103,24,-0.2566,0.2373
+Dalmarnock,Govan (Central),3,,,3,,
+Dalmarnock,Govanhill,11,-0.4609,0.1537,11,-0.4992,0.1419
+Dalmarnock,Greenhead,24,-0.2137,0.3161,24,-0.4407,0.0353
+Dalmarnock,Hutchesontown,24,0.2624,0.2155,24,0.1408,0.5216
+Dalmarnock,Kennedy Street,24,0.0697,0.7461,24,-0.0079,0.9714
+Dalmarnock,Kingston,12,-0.3292,0.2961,12,-0.5276,0.0953
+Dalmarnock,Kinning Park,18,0.0515,0.8392,18,0.0162,0.9508
+Dalmarnock,Maryhill,24,-0.3414,0.1025,24,-0.5231,0.0104
+Dalmarnock,Parkhead,21,0.5243,0.0147,21,0.3493,0.1311
+Dalmarnock,Partick,14,0.2965,0.3034,14,0.0451,0.8837
+Dalmarnock,Pollokshaws,1,,,1,,
+Dalmarnock,Springbank,21,0.3545,0.1149,21,0.1053,0.6588
+Dalmarnock,Springburn,24,0.099,0.6453,24,-0.0517,0.8147
+Dalmarnock,Stobcross,24,0.0443,0.8373,24,-0.1296,0.5557
+Dalmarnock,Townhead,24,-0.0137,0.9494,24,-0.1824,0.4047
+Dalmarnock,Whiteinch,1,,,1,,
+Dalmarnock,Whitevale,24,0.2461,0.2464,24,0.1662,0.4484
+Dalmarnock,Woodside,24,0.1147,0.5937,24,0.0423,0.8479
+Garngad,Gorbals,14,0.0318,0.914,14,-0.1176,0.7021
+Garngad,Govan (Central),3,,,3,,
+Garngad,Govanhill,11,0.4286,0.1884,11,0.4185,0.2287
+Garngad,Greenhead,14,0.1882,0.5193,14,-0.0034,0.9913
+Garngad,Hutchesontown,14,0.1493,0.6106,14,-0.0644,0.8344
+Garngad,Kennedy Street,14,0.1382,0.6376,14,0.0732,0.8122
+Garngad,Kingston,12,0.0209,0.9485,12,0.0427,0.9007
+Garngad,Kinning Park,14,-0.0713,0.8087,14,-0.087,0.7775
+Garngad,Maryhill,14,0.513,0.0607,14,0.3703,0.2129
+Garngad,Parkhead,14,0.1744,0.551,14,0.0457,0.8822
+Garngad,Partick,14,0.9854,0.0,14,0.9845,0.0
+Garngad,Pollokshaws,1,,,1,,
+Garngad,Springbank,14,0.0783,0.7902,14,-0.1013,0.742
+Garngad,Springburn,14,0.1236,0.6738,14,-0.0779,0.8004
+Garngad,Stobcross,14,0.3832,0.1762,14,0.2307,0.4483
+Garngad,Townhead,14,0.0536,0.8555,14,-0.1762,0.5647
+Garngad,Whiteinch,1,,,1,,
+Garngad,Whitevale,14,-0.0733,0.8033,14,-0.1989,0.5147
+Garngad,Woodside,14,0.2397,0.4091,14,0.1387,0.6513
+Gorbals,Govan (Central),3,,,3,,
+Gorbals,Govanhill,11,0.0268,0.9377,11,0.0918,0.8008
+Gorbals,Greenhead,28,0.0768,0.6978,28,0.0607,0.7636
+Gorbals,Hutchesontown,28,-0.0003,0.9986,28,-0.0902,0.6547
+Gorbals,Kennedy Street,28,-0.394,0.038,28,-0.533,0.0042
+Gorbals,Kingston,12,-0.324,0.3043,12,-0.4261,0.1913
+Gorbals,Kinning Park,18,0.2285,0.3618,18,0.2207,0.3945
+Gorbals,Maryhill,28,-0.0094,0.9622,28,-0.1269,0.5283
+Gorbals,Parkhead,21,-0.044,0.8499,21,-0.2449,0.2981
+Gorbals,Partick,14,0.0767,0.7945,14,-0.0904,0.7689
+Gorbals,Pollokshaws,1,,,1,,
+Gorbals,Springbank,21,0.2864,0.2082,21,0.1498,0.5285
+Gorbals,Springburn,28,0.0822,0.6775,28,0.0045,0.9823
+Gorbals,Stobcross,28,0.0599,0.7621,28,-0.0204,0.9196
+Gorbals,Townhead,28,0.4814,0.0095,28,0.4773,0.0118
+Gorbals,Whiteinch,1,,,1,,
+Gorbals,Whitevale,26,-0.079,0.7012,26,-0.1872,0.3703
+Gorbals,Woodside,28,-0.027,0.8916,28,-0.0678,0.7368
+Govan (Central),Govanhill,3,,,3,,
+Govan (Central),Greenhead,3,,,3,,
+Govan (Central),Hutchesontown,3,,,3,,
+Govan (Central),Kennedy Street,3,,,3,,
+Govan (Central),Kingston,3,,,3,,
+Govan (Central),Kinning Park,3,,,3,,
+Govan (Central),Maryhill,3,,,3,,
+Govan (Central),Parkhead,3,,,3,,
+Govan (Central),Partick,3,,,3,,
+Govan (Central),Pollokshaws,1,,,1,,
+Govan (Central),Springbank,3,,,3,,
+Govan (Central),Springburn,3,,,3,,
+Govan (Central),Stobcross,3,,,3,,
+Govan (Central),Townhead,3,,,3,,
+Govan (Central),Whiteinch,1,,,1,,
+Govan (Central),Whitevale,3,,,3,,
+Govan (Central),Woodside,3,,,3,,
+Govanhill,Greenhead,11,-0.1408,0.6796,11,-0.0843,0.8169
+Govanhill,Hutchesontown,11,-0.0098,0.9771,11,0.0755,0.8358
+Govanhill,Kennedy Street,11,-0.1934,0.5689,11,-0.1712,0.6363
+Govanhill,Kingston,11,0.1942,0.5672,11,0.2371,0.5096
+Govanhill,Kinning Park,11,-0.0933,0.785,11,-0.0754,0.8359
+Govanhill,Maryhill,11,-0.1216,0.7217,11,-0.0536,0.883
+Govanhill,Parkhead,11,-0.1545,0.6501,11,-0.1051,0.7726
+Govanhill,Partick,11,-0.079,0.8175,11,0.0002,0.9995
+Govanhill,Pollokshaws,1,,,1,,
+Govanhill,Springbank,11,-0.0475,0.8898,11,0.0237,0.9482
+Govanhill,Springburn,11,-0.1615,0.6353,11,-0.1088,0.7649
+Govanhill,Stobcross,11,-0.0611,0.8584,11,-0.0116,0.9747
+Govanhill,Townhead,11,-0.0911,0.7898,11,-0.0225,0.9508
+Govanhill,Whiteinch,1,,,1,,
+Govanhill,Whitevale,11,-0.0529,0.8772,11,0.0138,0.9698
+Govanhill,Woodside,11,0.1212,0.7226,11,0.1494,0.6804
+Greenhead,Hutchesontown,28,0.0796,0.6874,28,0.0065,0.9743
+Greenhead,Kennedy Street,28,-0.2306,0.2379,28,-0.3439,0.079
+Greenhead,Kingston,12,0.2505,0.4322,12,0.1987,0.558
+Greenhead,Kinning Park,18,-0.0388,0.8786,18,-0.0851,0.7454
+Greenhead,Maryhill,28,-0.0611,0.7575,28,-0.1973,0.3239
+Greenhead,Parkhead,21,0.192,0.4044,21,-0.089,0.7091
+Greenhead,Partick,14,0.1323,0.652,14,-0.1103,0.7199
+Greenhead,Pollokshaws,1,,,1,,
+Greenhead,Springbank,21,0.2055,0.3715,21,-0.0777,0.7448
+Greenhead,Springburn,28,0.1066,0.5894,28,0.0343,0.8652
+Greenhead,Stobcross,28,-0.4706,0.0115,28,-0.682,0.0001
+Greenhead,Townhead,28,0.4543,0.0152,28,0.4461,0.0197
+Greenhead,Whiteinch,1,,,1,,
+Greenhead,Whitevale,26,0.0088,0.966,26,-0.2766,0.1807
+Greenhead,Woodside,28,0.0983,0.6188,28,0.0637,0.7523
+Hutchesontown,Kennedy Street,28,0.4557,0.0148,28,0.2445,0.219
+Hutchesontown,Kingston,12,0.1045,0.7464,12,0.0282,0.9344
+Hutchesontown,Kinning Park,18,0.0612,0.8094,18,0.0321,0.9026
+Hutchesontown,Maryhill,28,0.4157,0.0278,28,0.072,0.7211
+Hutchesontown,Parkhead,21,0.6341,0.002,21,0.515,0.0201
+Hutchesontown,Partick,14,0.2135,0.4637,14,-0.0201,0.9482
+Hutchesontown,Pollokshaws,1,,,1,,
+Hutchesontown,Springbank,21,0.2686,0.239,21,0.0207,0.9309
+Hutchesontown,Springburn,28,0.69,0.0,28,0.5303,0.0044
+Hutchesontown,Stobcross,28,0.2962,0.126,28,-0.0521,0.7962
+Hutchesontown,Townhead,28,0.2568,0.1871,28,0.0054,0.9788
+Hutchesontown,Whiteinch,1,,,1,,
+Hutchesontown,Whitevale,26,0.6637,0.0002,26,0.5669,0.0031
+Hutchesontown,Woodside,28,0.3388,0.0778,28,0.2232,0.2631
+Kennedy Street,Kingston,12,0.4383,0.1541,12,0.4206,0.1977
+Kennedy Street,Kinning Park,18,0.275,0.2694,18,0.2685,0.2974
+Kennedy Street,Maryhill,28,0.6134,0.0005,28,0.4386,0.0221
+Kennedy Street,Parkhead,21,0.6439,0.0016,21,0.6005,0.0051
+Kennedy Street,Partick,14,0.189,0.5176,14,0.1212,0.6932
+Kennedy Street,Pollokshaws,1,,,1,,
+Kennedy Street,Springbank,21,0.1391,0.5475,21,0.0009,0.9969
+Kennedy Street,Springburn,28,0.3883,0.0411,28,0.1272,0.5271
+Kennedy Street,Stobcross,28,0.708,0.0,28,0.5927,0.0011
+Kennedy Street,Townhead,28,-0.222,0.2563,28,-0.5728,0.0018
+Kennedy Street,Whiteinch,1,,,1,,
+Kennedy Street,Whitevale,26,0.3886,0.0498,26,0.289,0.1611
+Kennedy Street,Woodside,28,0.1864,0.3422,28,0.0524,0.7953
+Kingston,Kinning Park,12,-0.1309,0.6851,12,-0.1524,0.6546
+Kingston,Maryhill,12,0.2804,0.3774,12,0.2298,0.4967
+Kingston,Parkhead,12,-0.0764,0.8134,12,-0.1432,0.6744
+Kingston,Partick,12,0.4025,0.1946,12,0.376,0.2545
+Kingston,Pollokshaws,1,,,1,,
+Kingston,Springbank,12,-0.1992,0.5348,12,-0.3113,0.3514
+Kingston,Springburn,12,-0.0868,0.7886,12,-0.1752,0.6064
+Kingston,Stobcross,12,-0.0112,0.9725,12,-0.0724,0.8326
+Kingston,Townhead,12,-0.2102,0.512,12,-0.3387,0.3083
+Kingston,Whiteinch,1,,,1,,
+Kingston,Whitevale,12,-0.2748,0.3873,12,-0.3516,0.2891
+Kingston,Woodside,12,0.234,0.4641,12,0.2112,0.533
+Kinning Park,Maryhill,18,0.0908,0.7201,18,0.0646,0.8055
+Kinning Park,Parkhead,18,0.3695,0.1312,18,0.3754,0.1376
+Kinning Park,Partick,14,-0.0224,0.9395,14,-0.0362,0.9064
+Kinning Park,Pollokshaws,1,,,1,,
+Kinning Park,Springbank,18,-0.0035,0.9889,18,-0.0356,0.8921
+Kinning Park,Springburn,18,-0.1206,0.6335,18,-0.1713,0.5111
+Kinning Park,Stobcross,18,0.202,0.4214,18,0.1979,0.4465
+Kinning Park,Townhead,18,-0.1509,0.55,18,-0.2135,0.4106
+Kinning Park,Whiteinch,1,,,1,,
+Kinning Park,Whitevale,18,0.3035,0.2209,18,0.2984,0.2447
+Kinning Park,Woodside,18,0.1533,0.5437,18,0.1399,0.5922
+Maryhill,Parkhead,21,0.4372,0.0475,21,0.2423,0.3033
+Maryhill,Partick,14,0.5387,0.0468,14,0.3645,0.2208
+Maryhill,Pollokshaws,1,,,1,,
+Maryhill,Springbank,21,0.0854,0.7127,21,-0.2437,0.3006
+Maryhill,Springburn,28,0.4046,0.0327,28,0.0123,0.9516
+Maryhill,Stobcross,28,0.7164,0.0,28,0.5424,0.0035
+Maryhill,Townhead,28,0.1267,0.5206,28,-0.2486,0.2112
+Maryhill,Whiteinch,1,,,1,,
+Maryhill,Whitevale,26,0.574,0.0022,26,0.4614,0.0203
+Maryhill,Woodside,28,0.1527,0.4379,28,-0.0502,0.8036
+Parkhead,Partick,14,0.2147,0.461,14,0.072,0.8153
+Parkhead,Pollokshaws,1,,,1,,
+Parkhead,Springbank,21,0.5915,0.0047,21,0.4752,0.0342
+Parkhead,Springburn,21,0.2537,0.2671,21,0.0425,0.8588
+Parkhead,Stobcross,21,0.4633,0.0344,21,0.2785,0.2345
+Parkhead,Townhead,21,0.0167,0.9427,21,-0.2897,0.2154
+Parkhead,Whiteinch,1,,,1,,
+Parkhead,Whitevale,21,0.7086,0.0003,21,0.6461,0.0021
+Parkhead,Woodside,21,0.314,0.1657,21,0.1892,0.4243
+Partick,Pollokshaws,1,,,1,,
+Partick,Springbank,14,0.1069,0.7161,14,-0.0978,0.7506
+Partick,Springburn,14,0.1425,0.6269,14,-0.0901,0.7698
+Partick,Stobcross,14,0.4497,0.1066,14,0.2864,0.3428
+Partick,Townhead,14,0.0405,0.8907,14,-0.2342,0.4413
+Partick,Whiteinch,1,,,1,,
+Partick,Whitevale,14,-0.0212,0.9425,14,-0.1615,0.5981
+Partick,Woodside,14,0.2447,0.3991,14,0.1287,0.6753
+Pollokshaws,Springbank,1,,,1,,
+Pollokshaws,Springburn,1,,,1,,
+Pollokshaws,Stobcross,1,,,1,,
+Pollokshaws,Townhead,1,,,1,,
+Pollokshaws,Whiteinch,1,,,1,,
+Pollokshaws,Whitevale,1,,,1,,
+Pollokshaws,Woodside,1,,,1,,
+Springbank,Springburn,21,0.181,0.4323,21,-0.0564,0.8134
+Springbank,Stobcross,21,0.417,0.06,21,0.2101,0.3739
+Springbank,Townhead,21,0.3035,0.1811,21,0.0815,0.7326
+Springbank,Whiteinch,1,,,1,,
+Springbank,Whitevale,21,0.2014,0.3813,21,0.0187,0.9378
+Springbank,Woodside,21,-0.0826,0.7219,21,-0.2916,0.2122
+Springburn,Stobcross,28,0.5066,0.0059,28,0.2358,0.2365
+Springburn,Townhead,28,0.5192,0.0046,28,0.3488,0.0746
+Springburn,Whiteinch,1,,,1,,
+Springburn,Whitevale,26,0.2269,0.2649,26,0.001,0.9962
+Springburn,Woodside,28,0.2406,0.2175,28,0.0874,0.6646
+Stobcross,Townhead,28,0.0171,0.931,28,-0.3388,0.0838
+Stobcross,Whiteinch,1,,,1,,
+Stobcross,Whitevale,26,0.373,0.0606,26,0.1749,0.4029
+Stobcross,Woodside,28,0.1354,0.4922,28,-0.0429,0.8319
+Townhead,Whiteinch,1,,,1,,
+Townhead,Whitevale,26,0.0416,0.8401,26,-0.2323,0.2639
+Townhead,Woodside,28,-0.1376,0.4851,28,-0.311,0.1143
+Whiteinch,Whitevale,1,,,1,,
+Whiteinch,Woodside,1,,,1,,
+Whitevale,Woodside,26,0.1422,0.4883,26,0.0306,0.8846

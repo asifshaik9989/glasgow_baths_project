@@ -1,0 +1,17 @@
+series,model,regressor,n_years,coef,se,pct_per_degree,ci95_pct_lo,ci95_pct_hi,p
+Bathers,A. main: war and 1913 dummies,d_annual,61,0.0584,0.0217,6.01,1.5,10.7,0.009
+Bathers,B. war years and 1913 dropped,d_annual,49,0.0405,0.0186,4.13,0.3,8.1,0.035
+Bathers,"C. as A, also dropping 1940",d_annual,60,0.0493,0.0187,5.05,1.2,9.1,0.011
+Bathers,"D. as A, also dropping 1918 (+32% rise, unexplained)",d_annual,60,0.0507,0.0202,5.2,1.0,9.5,0.015
+Bathers,"E. 1901-1939 only (no WWII), dummies",d_annual,39,0.102,0.0256,10.74,5.1,16.7,0.0
+Bathers,"F. 1946-1961 only, no dummies",d_annual,14,0.0129,0.0241,1.3,-3.9,6.8,0.603
+Bathers,G. summer and winter temperature together,d_summer_JJA,61,0.0084,0.0147,0.84,-2.1,3.9,0.571
+Bathers,G. summer and winter temperature together,d_winter_DJF,61,0.0277,0.0117,2.81,0.4,5.2,0.021
+Washers,A. main: war and 1913 dummies,d_annual,59,-0.0066,0.0126,-0.66,-3.1,1.9,0.602
+Washers,B. war years and 1913 dropped,d_annual,47,-0.005,0.0131,-0.49,-3.1,2.2,0.708
+Washers,"C. as A, also dropping 1940",d_annual,58,-0.0086,0.0127,-0.85,-3.3,1.7,0.501
+Washers,"D. as A, also dropping 1918 (+32% rise, unexplained)",d_annual,58,-0.0059,0.0131,-0.59,-3.2,2.1,0.655
+Washers,"E. 1901-1939 only (no WWII), dummies",d_annual,39,-0.0023,0.013,-0.23,-2.8,2.4,0.862
+Washers,"F. 1946-1961 only, no dummies",d_annual,14,-0.0129,0.0231,-1.28,-6.1,3.8,0.587
+Washers,G. summer and winter temperature together,d_summer_JJA,59,-0.0153,0.0108,-1.52,-3.6,0.6,0.161
+Washers,G. summer and winter temperature together,d_winter_DJF,59,-0.0001,0.006,-0.01,-1.2,1.2,0.986

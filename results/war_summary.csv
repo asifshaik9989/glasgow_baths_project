@@ -1,0 +1,7 @@
+series,war,war_years,n_war_years,mean_log_change_war,mean_log_change_non_war,sd_non_war,n_non_war,z,level_end_of_war_vs_baseline_pct,lowest_war_year,lowest_pct_of_baseline
+Bathers,First World War,1915-1919,5,0.0726,0.0254,0.0864,55,0.55,43.7,1917,103.0
+Bathers,Second World War,1940-1945,6,0.0028,0.0254,0.0864,55,-0.26,1.7,1940,66.8
+Washers,First World War,1915-1919,5,0.0267,0.0346,0.0851,52,-0.09,14.3,1915,108.7
+Washers,Second World War,1940-1945,6,0.0073,0.0346,0.0851,52,-0.32,4.5,1942,91.0
+Establishments,First World War,1915-1919,5,0.0191,0.0262,0.0643,55,-0.11,10.0,1915,100.0
+Establishments,Second World War,1940-1945,6,-0.0058,0.0262,0.0643,55,-0.5,-3.4,1941,96.6

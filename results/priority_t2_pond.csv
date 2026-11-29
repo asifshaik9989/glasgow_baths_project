@@ -1,0 +1,7 @@
+outcome,regressor,n_years,pct_per_degree,ci95_lo,ci95_hi,p
+ponds (same ponds in both years),d_annual,25,18.28,8.6,28.8,0.001
+ponds (same ponds in both years),d_summer_JJA,25,6.12,0.5,12.0,0.033
+rest of bathers (bathers minus pond swimmers),d_annual,25,3.09,-3.4,10.0,0.338
+rest of bathers (bathers minus pond swimmers),d_summer_JJA,25,-1.59,-5.0,2.0,0.36
+"all bathers, same years",d_annual,25,12.67,5.4,20.5,0.001
+"all bathers, same years",d_summer_JJA,25,3.55,-1.0,8.3,0.122

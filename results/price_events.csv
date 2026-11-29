@@ -1,0 +1,15 @@
+series,price_change_year,log_price_change,compare,usable,log_attendance_change,mean_other,sd_other,z
+Bathers,1920,0.405,year of change,True,0.1357,0.0246,0.0756,1.47
+Bathers,1920,0.405,next year,True,-0.0198,0.0246,0.0756,-0.59
+Bathers,1933,0.288,year of change,True,-0.0489,0.0243,0.0757,-0.97
+Bathers,1933,0.288,next year,True,-0.0088,0.0243,0.0757,-0.44
+Bathers,1956,0.405,year of change,True,0.0642,0.0265,0.0735,0.51
+Bathers,1956,0.405,next year,True,-0.0858,0.0265,0.0735,-1.53
+Bathers,1959,0.511,year of change,True,0.0714,0.0243,0.0757,0.62
+Bathers,1959,0.511,next year,True,-0.0094,0.0243,0.0757,-0.44
+Washers,1920,0.405,year of change,True,0.0139,0.0128,0.0752,0.01
+Washers,1920,0.405,next year,True,0.0772,0.0128,0.0752,0.86
+Washers,1941,0.288,year of change,False,0.0507,0.0145,0.075,0.48
+Washers,1941,0.288,next year,False,-0.0791,0.0145,0.075,-1.25
+Washers,1956,0.405,year of change,False,,0.0145,0.075,
+Washers,1956,0.405,next year,False,,0.0145,0.075,

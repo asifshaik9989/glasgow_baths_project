@@ -1,0 +1,58 @@
+series,war,year,phase,value,pct_of_baseline,log_change
+Bathers,First World War,1914,pre-war baseline,1202663.0,100.0,0.2162
+Bathers,First World War,1915,war,1297085.0,107.9,0.0756
+Bathers,First World War,1916,war,1280119.0,106.4,-0.0132
+Bathers,First World War,1917,war,1239135.0,103.0,-0.0325
+Bathers,First World War,1918,war,1629639.0,135.5,0.2739
+Bathers,First World War,1919,war,1728626.0,143.7,0.059
+Bathers,First World War,1920,post-war,1979930.0,164.6,0.1357
+Bathers,First World War,1921,post-war,1941127.0,161.4,-0.0198
+Bathers,First World War,1922,post-war,1801376.0,149.8,-0.0747
+Bathers,Second World War,1939,pre-war baseline,2602983.0,100.0,-0.0262
+Bathers,Second World War,1940,war,1739575.0,66.8,-0.403
+Bathers,Second World War,1941,war,1831874.0,70.4,0.0517
+Bathers,Second World War,1942,war,2178823.0,83.7,0.1734
+Bathers,Second World War,1943,war,2334145.0,89.7,0.0689
+Bathers,Second World War,1944,war,2468080.0,94.8,0.0558
+Bathers,Second World War,1945,war,2646393.0,101.7,0.0698
+Bathers,Second World War,1946,post-war,3249930.0,124.9,0.2054
+Bathers,Second World War,1947,post-war,3353612.0,128.8,0.0314
+Bathers,Second World War,1948,post-war,3113027.0,119.6,-0.0744
+Washers,First World War,1914,pre-war baseline,872976.0,100.0,0.061
+Washers,First World War,1915,war,949019.0,108.7,0.0835
+Washers,First World War,1916,war,1057877.0,121.2,0.1086
+Washers,First World War,1917,war,1088606.0,124.7,0.0286
+Washers,First World War,1918,war,1080629.0,123.8,-0.0074
+Washers,First World War,1919,war,997778.0,114.3,-0.0798
+Washers,First World War,1920,post-war,1011695.0,115.9,0.0139
+Washers,First World War,1921,post-war,1092908.0,125.2,0.0772
+Washers,First World War,1922,post-war,1111276.0,127.3,0.0167
+Washers,Second World War,1939,pre-war baseline,1598984.0,100.0,0.0388
+Washers,Second World War,1940,war,1497764.0,93.7,-0.0654
+Washers,Second World War,1941,war,1575709.0,98.5,0.0507
+Washers,Second World War,1942,war,1455874.0,91.0,-0.0791
+Washers,Second World War,1943,war,1519990.0,95.1,0.0431
+Washers,Second World War,1944,war,1626938.0,101.7,0.068
+Washers,Second World War,1945,war,1670870.0,104.5,0.0266
+Washers,Second World War,1946,post-war,1719753.0,107.6,0.0288
+Washers,Second World War,1947,post-war,1888570.0,118.1,0.0936
+Washers,Second World War,1948,post-war,1927367.0,120.5,0.0203
+Establishments,First World War,1914,pre-war baseline,20.0,100.0,0.1054
+Establishments,First World War,1915,war,20.0,100.0,0.0
+Establishments,First World War,1916,war,21.0,105.0,0.0488
+Establishments,First World War,1917,war,22.0,110.0,0.0465
+Establishments,First World War,1918,war,22.0,110.0,0.0
+Establishments,First World War,1919,war,22.0,110.0,0.0
+Establishments,First World War,1920,post-war,22.0,110.0,0.0
+Establishments,First World War,1921,post-war,22.0,110.0,0.0
+Establishments,First World War,1922,post-war,22.0,110.0,0.0
+Establishments,Second World War,1939,pre-war baseline,29.0,100.0,0.0
+Establishments,Second World War,1940,war,29.0,100.0,0.0
+Establishments,Second World War,1941,war,28.0,96.6,-0.0351
+Establishments,Second World War,1942,war,28.0,96.6,0.0
+Establishments,Second World War,1943,war,28.0,96.6,0.0
+Establishments,Second World War,1944,war,28.0,96.6,0.0
+Establishments,Second World War,1945,war,28.0,96.6,0.0
+Establishments,Second World War,1946,post-war,28.0,96.6,0.0
+Establishments,Second World War,1947,post-war,28.0,96.6,0.0
+Establishments,Second World War,1948,post-war,28.0,96.6,0.0

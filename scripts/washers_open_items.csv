@@ -1,0 +1,5 @@
+year,rows_found,sum_of_rows,printed_total,difference,source,action
+1900,9,276905,,,vol 1 pdf p77,check the rows against the page scan
+1901,11,348912,,,vol 1 pdf p92,check the rows against the page scan
+1902,11,349482,384673,-35191,vol 1 pdf p110,check the rows against the page scan
+1928,21,1088938,1356707,-267769,vol 4 pdf p17,check the rows against the page scan

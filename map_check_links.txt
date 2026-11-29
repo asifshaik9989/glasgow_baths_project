@@ -1,0 +1,33 @@
+MAP CHECK LIST (open each link; the NLS link uses the same map-viewer format as David's links; 170s is the later OS layer he used for Springbank)
+
+For each: does the map show a baths or wash-house at the pin, on the street named? If yes, tick it. If not, click the baths on the map and copy the lat and lon from the address bar into data\clean\establishment_locations.csv (blank the old pair and change coordinate_source to say how you checked). If you cannot find it, blank lat and lon and put NOT GEOCODED at the start of coordinate_source. Then rerun washers_correlation.py, analysis_new_facilities.py, analysis_priority.py.
+
+[ ] Garngad: Garnock Street, opened 15 Jan 1914
+    OpenStreetMap: https://www.openstreetmap.org/?mlat=55.87088&mlon=-4.22443#map=18/55.87088/-4.22443
+    NLS 1910 Post Office map: https://maps.nls.uk/geo/explore/#zoom=18&lat=55.87088&lon=-4.22443&layers=109707656&b=osm&o=100
+    NLS later OS map (170s): https://maps.nls.uk/geo/explore/#zoom=18&lat=55.87088&lon=-4.22443&layers=170s&b=osm&o=100
+
+[ ] Kingston: 96 Nelson Street, opened 8 Oct 1915
+    OpenStreetMap: https://www.openstreetmap.org/?mlat=55.85308&mlon=-4.26193#map=18/55.85308/-4.26193
+    NLS 1910 Post Office map: https://maps.nls.uk/geo/explore/#zoom=18&lat=55.85308&lon=-4.26193&layers=109707656&b=osm&o=100
+    NLS later OS map (170s): https://maps.nls.uk/geo/explore/#zoom=18&lat=55.85308&lon=-4.26193&layers=170s&b=osm&o=100
+
+[ ] Pollokshaws: Ashtree Road, opened 25 Apr 1927 (only 2 years of data: not in the correlation test; it matters only for the 1927 opening, which also needs Cowcaddens)
+    OpenStreetMap: https://www.openstreetmap.org/?mlat=55.82563&mlon=-4.29568#map=18/55.82563/-4.29568
+    NLS 1910 Post Office map: https://maps.nls.uk/geo/explore/#zoom=18&lat=55.82563&lon=-4.29568&layers=109707656&b=osm&o=100
+    NLS later OS map (170s): https://maps.nls.uk/geo/explore/#zoom=18&lat=55.82563&lon=-4.29568&layers=170s&b=osm&o=100
+
+[ ] Partick: Douglas Street, opened 26 Jan 1914 (the geocode is Purdon Street: is Douglas Street nearby, and are the baths there?)
+    OpenStreetMap: https://www.openstreetmap.org/?mlat=55.87025&mlon=-4.30479#map=18/55.87025/-4.30479
+    NLS 1910 Post Office map: https://maps.nls.uk/geo/explore/#zoom=18&lat=55.87025&lon=-4.30479&layers=109707656&b=osm&o=100
+    NLS later OS map (170s): https://maps.nls.uk/geo/explore/#zoom=18&lat=55.87025&lon=-4.30479&layers=170s&b=osm&o=100
+
+[ ] Govan (Central): Wallace Street, opened 17 Apr 1925 (REJECTED candidate: Nominatim hit in Tradeston, under 0.2 km from Kingston; is there a baths here, or is Wallace Street in Govan proper elsewhere?)
+    OpenStreetMap: https://www.openstreetmap.org/?mlat=55.85236&mlon=-4.26450#map=18/55.85236/-4.26450
+    NLS 1910 Post Office map: https://maps.nls.uk/geo/explore/#zoom=18&lat=55.85236&lon=-4.26450&layers=109707656&b=osm&o=100
+    NLS later OS map (170s): https://maps.nls.uk/geo/explore/#zoom=18&lat=55.85236&lon=-4.26450&layers=170s&b=osm&o=100
+
+[ ] Cowcaddens: Water Street, opened 11 Feb 1927 (no coordinates; the pin is the approximate Cowcaddens district centre, search for Water Street from there) (only 2 years of data)
+    OpenStreetMap: https://www.openstreetmap.org/?mlat=55.8668&mlon=-4.2578#map=18/55.8668/-4.2578
+    NLS 1910 Post Office map: https://maps.nls.uk/geo/explore/#zoom=18&lat=55.8668&lon=-4.2578&layers=109707656&b=osm&o=100
+    NLS later OS map (170s): https://maps.nls.uk/geo/explore/#zoom=18&lat=55.8668&lon=-4.2578&layers=170s&b=osm&o=100

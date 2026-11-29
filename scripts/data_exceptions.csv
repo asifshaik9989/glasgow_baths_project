@@ -1,0 +1,31 @@
+series,facility,year,value,reason,source
+Swimmers (swimming ponds),Bain Square,1901,,row not readable from text layer,pdf p86
+Swimmers (swimming ponds),(year level),1902,383709,"sum of parsed facilities 383,709 vs printed total 384,795",check against page image
+Swimmers (swimming ponds),Cranstonhill,1902,66095,male+female does not equal total and year total not confirmed,vol 1 pdf p103
+Swimmers (swimming ponds),Gorbals,1902,74227,male+female does not equal total and year total not confirmed,vol 1 pdf p103
+Swimmers (swimming ponds),Maryhill,1902,34333,male+female does not equal total and year total not confirmed,vol 1 pdf p103
+Swimmers (swimming ponds),Springburn,1902,34848,male+female does not equal total and year total not confirmed,vol 1 pdf p103
+Swimmers (swimming ponds),Whitevale,1902,,row not readable from text layer,pdf p103
+Swimmers (swimming ponds),(year level),1903,406066,printed total not read; 8 facilities parsed,check against page image
+Swimmers (swimming ponds),(year level),1907,580928,"sum of parsed facilities 580,928 vs printed total 599,523",check against page image
+Swimmers (swimming ponds),Woodside,1907,37318,male+female does not equal total and year total not confirmed,vol 1 pdf p190
+Swimmers (swimming ponds),(year level),1909,619403,printed total not read; 9 facilities parsed,check against page image
+Swimmers (swimming ponds),Gorbals,1909,79794,male+female does not equal total and year total not confirmed,vol 2 pdf p33
+Swimmers (swimming ponds),Greenhead,1909,95454,male+female does not equal total and year total not confirmed,vol 2 pdf p33
+Swimmers (swimming ponds),Kinning Park,1909,60491,male+female does not equal total and year total not confirmed,vol 2 pdf p33
+Swimmers (swimming ponds),Townhead,1909,75183,male+female does not equal total and year total not confirmed,vol 2 pdf p33
+Swimmers (swimming ponds),(year level),1915,881553,"sum of parsed facilities 881,553 vs printed total 880,553",check against page image
+Swimmers (swimming ponds),(year level),1920,968898,"sum of parsed facilities 968,898 vs printed total 1,062,220",check against page image
+Swimmers (swimming ponds),Govan,1920,70012,male+female does not equal total and year total not confirmed,vol 3 pdf p57
+Swimmers (swimming ponds),Townhead,1920,,row not readable from text layer,pdf p57
+Swimmers (swimming ponds),(year level),1923,1027839,"sum of parsed facilities 1,027,839 vs printed total 1,173,849",check against page image
+Swimmers (swimming ponds),Whitevale,1923,,row not readable from text layer,pdf p115
+Swimmers (swimming ponds),(year level),1924,1103598,printed total not read; 11 facilities parsed,check against page image
+Washers (all wash-houses),Citywide,1956,,printed as a dash in the yearly summary table (not published),vol 6 pdf p93 and later reports
+Washers (wash-house),(year level),1900,276905,"9 facilities parsed, sum 276,905 vs verified citywide 292,637",check against page image
+Washers (wash-house),(year level),1902,384673,"12 facilities parsed, sum 384,673 vs verified citywide 384,678",check against page image
+Washers (wash-house),(year level),1906,488892,"12 facilities parsed, sum 488,892 vs verified citywide 531,114",check against page image
+Washers (wash-house),(year level),1907,608968,"15 facilities parsed, sum 608,968 vs verified citywide 608,898",check against page image
+Washers (wash-house),(year level),1910,700629,"16 facilities parsed, sum 700,629 vs verified citywide 703,649",check against page image
+Washers (wash-house),(year level),1911,736211,"16 facilities parsed, sum 736,211 vs verified citywide 736,514",check against page image
+Washers (wash-house),(year level),1912,769041,"16 facilities parsed, sum 769,041 vs verified citywide 769,042",check against page image

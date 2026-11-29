@@ -1,0 +1,7 @@
+.RData
+.Rhistory
+.Rproj.user/
+__pycache__/
+*.pyc
+rsconnect/
+pdf/

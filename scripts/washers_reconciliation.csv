@@ -1,0 +1,30 @@
+year,rows_found,sum_of_rows_incl_machine_washing,printed_total,difference,status,report_tables_seen,tables_agreeing,source,notes
+1900,9,276905,,,open,2,2,vol 1 pdf p77,
+1901,11,348912,,,open,2,2,vol 1 pdf p92,
+1902,11,349482,384673,-35191,open,1,1,vol 1 pdf p110,
+1903,12,432138,432168,-30,near,1,1,vol 1 pdf p144,
+1904,13,461187,461187,0,exact,2,2,vol 1 pdf p144,
+1905,13,498125,498125,0,exact,2,2,vol 1 pdf p161,
+1906,13,531114,531114,0,exact,2,1,vol 1 pdf p197,"Stobcross: reports disagree (40,484 / 42,768)"
+1907,15,608968,608968,0,exact,2,2,vol 1 pdf p197,
+1908,15,679093,679093,0,repaired,2,0,"chosen from vol 2 pdf p21, vol 2 pdf p40","Springbank: 53,049 chosen between readings 53,019, 53,049 in the report tables; Stobcross: 48,898 chosen between readings 48,808, 48,898 in the report tables; Woodside: 54,466 chosen between readings 51,466, 54,466 in the report tables; Springbank: reports disagree (53,049 / 53,019); Stobcross: reports disagree (48,808 / 48,898); Woodside: reports disagree (54,466 / 51,466)"
+1909,15,674862,674862,0,exact,2,2,vol 2 pdf p40,
+1910,16,703629,703649,-20,near,2,0,"latest report readings (vol 2 pdf p59, vol 2 pdf p79)","Stobcross: tables read 41,414, 48,311 (14.3% apart); 48,311 used (over 1%: latest figure used; confirm on the scan); Woodside: tables read 51,524, 54,524 (5.5% apart); 54,524 used (over 1%: judgement, reading that brings the rows closest to the printed total used; confirm on the scan)"
+1911,16,736211,736514,-303,near,2,0,"latest report readings (vol 2 pdf p79, vol 2 pdf p94)","Bain Square: tables read 40,601, 40,604 (0.0% apart); 40,601 used (within 1%: latest figure used); Gorbals: tables read 39,143, 61,435 (57.0% apart); 39,143 used (over 1%: judgement, reading that brings the rows closest to the printed total used; confirm on the scan)"
+1912,16,769041,769042,-1,near,2,2,vol 2 pdf p94,
+1913,16,821329,821329,0,exact,2,1,vol 2 pdf p115,"Kennedy Street: reports disagree (49,793 / 51,312)"
+1914,18,872976,872976,0,exact,2,1,vol 2 pdf p136,
+1915,18,949019,949019,0,exact,2,1,vol 2 pdf p157,"Kennedy Street: reports disagree (49,271 / 55,376)"
+1916,19,1057877,1057877,0,exact,2,1,vol 2 pdf p178,"Springburn: reports disagree (35,710 / 35,740)"
+1917,20,1088606,1088606,0,exact,2,1,vol 3 pdf p16,"Kennedy Street: reports disagree (57,555 / 49,543)"
+1918,20,1080630,1080629,1,near,2,2,vol 3 pdf p16,
+1919,20,997778,997778,0,exact,2,0,"merged from vol 3 pdf p36, vol 3 pdf p56","Springburn: reports disagree (26,912 / 36,575); Whitevale: reports disagree (53,131 / 60,041)"
+1920,20,1011695,1011695,0,repaired,2,0,"chosen from vol 3 pdf p56, vol 3 pdf p76","Cranstonhill: 64,636 chosen between readings 61,636, 64,636 in the report tables; Greenhead: 37,640 chosen between readings 37,610, 37,640 in the report tables; Cranstonhill: reports disagree (61,636 / 64,636); Greenhead: reports disagree (37,640 / 37,610)"
+1921,20,1092910,1092908,2,near,2,2,vol 3 pdf p76,
+1922,20,1111276,1111276,0,exact,2,1,vol 3 pdf p96,"Woodside: reports disagree (61,507 / 49,376)"
+1923,20,1114658,1114658,0,exact,2,1,vol 3 pdf p117,"Govanhill: reports disagree (76,779 / 2,583)"
+1924,20,1101622,1101628,-6,near,2,1,vol 3 pdf p137,
+1925,21,1133267,1133269,-2,near,1,1,vol 3 pdf p157,
+1926,21,1190634,1190634,0,exact,1,1,vol 3 pdf p177,
+1927,24,1301019,1301019,0,exact,1,1,vol 3 pdf p197,
+1928,21,1088938,1356707,-267769,open,1,1,vol 4 pdf p17,

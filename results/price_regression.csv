@@ -1,0 +1,5 @@
+series,price_basis,n_years,n_price_changes,coef,se,p,r2
+Bathers,nominal,47,4,0.1,0.07,0.159,0.023
+Bathers,real (1939 prices),39,39,0.074,0.084,0.384,0.019
+Washers,nominal,47,2,0.041,0.055,0.465,0.012
+Washers,real (1939 prices),35,35,0.079,0.065,0.234,0.017

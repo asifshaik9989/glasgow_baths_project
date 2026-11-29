@@ -1,0 +1,262 @@
+RUN STEPS: GLASGOW BATHS DASHBOARD (R Studio + R Shiny)
+
+Live version: https://asif-msc-project.shinyapps.io/glasgow-baths-dashboard/
+Last updated: 25 October 2026 (section J added: build_phase2.py, analysis_phase3.py; section I added; washers rule changed to the supervisor's 1% rule and washers extended to 1927, G3b; scan checks, OCR scoring and analysis scripts added; file list corrected)
+
+A. ONE-TIME SETUP
+ 1. Install R (https://cran.r-project.org) and R Studio Desktop (https://posit.co/download/rstudio-desktop/).
+ 2. Unzip glasgow_baths_project.zip. Keep the folder structure unchanged: app.R and the data folder must sit side by side.
+ 3. In R Studio: File > Open File, and choose app.R from the unzipped folder.
+ 4. Set the working directory: Session > Set Working Directory > To Source File Location.
+ 5. In the Console (bottom left) run this once, then press Enter:
+      install.packages(c("shiny", "ggplot2", "dplyr", "readr", "DT", "bslib", "plotly"))
+    If asked to choose a CRAN mirror, choose any one.
+    (DT = paginated tables, bslib = page theme, plotly = hover tooltips on the chart.)
+
+B. RUN THE DASHBOARD
+ 6. With app.R open, click "Run App" (top right of the editor). The dashboard opens in a window or browser tab.
+    Alternative: in the Console run  shiny::runApp()
+ 7. To stop it, click the red stop sign in the Console, or press Esc.
+
+C. DEMONSTRATION FOR THE SUPERVISOR (about 4 minutes)
+ The app has four tabs: Time series, Coverage, Data and checks, About.
+ 1. Time series tab. The default is Citywide bathers, 1886 to 1961. Hover over a dot to see the facility, year,
+    value and check status. The toolbar at the top right of the chart zooms, pans and saves a PNG.
+ 2. Add the series "Washers (all wash-houses)" and "Establishments (baths and wash-houses, yearly summary table)"
+    to show use and the number of facilities. Note the fall in bathers in 1940 (war).
+ 3. Tick "Per 1,000 population". A hint appears under the tick box. Point out the jump in the printed population
+    in 1913 (800,000 to 1,015,717). The note under the chart explains that the per-1,000 rate also breaks at
+    1913 (the printed rate falls from 1,146 to 953) and that the printed population drops again in 1922 and 1944.
+ 4. Use the year slider and the preset buttons (before 1913, 1913 onwards, All years) to compare the two periods.
+ 5. Add "Revenue (GBP)", "Total expenditure (GBP)" and "Deficit met from rates (GBP)" to show the growing cost
+    to the rates.
+ 6. Remove the Citywide facility and the citywide series. Choose "Swimmers (swimming ponds)". The Facility list now
+    offers only facilities that have data for the chosen series. Select facilities such as Greenhead, Woodside and
+    Gorbals to show individual baths followed over time (1900 to 1917, partly to 1924).
+ 7. Coverage tab. Show which series exist for which facilities, the first and last year, and the gap years
+    (for example 1956 for citywide washers).
+ 8. Data and checks tab. Show the check status of each value. The table has search, sorting, column filters and
+    pages (25 rows by default). Use "Download selected data (CSV)".
+ 9. About tab. Show the notes and the links to the six source PDF volumes.
+10. Open data/clean/data_exceptions.csv: it lists the items still open (the wash-house totals for 1910 and 1912
+    before the washers merge; data_exceptions_updated.csv lists none after it). The 31 figures the text layer could not validate, 29 of them resolved on the page scans,
+    are in the Exceptions sheet of scripts/inventory_table.xlsx.
+11. The "Reset" button restores all defaults. On a phone or narrow window the filters sit above the results;
+    use "Show / hide filters" to collapse them.
+
+D. OPTIONAL: TEST THE APP
+ In the R Studio Console (working directory = the project folder) run:  source("test_app.R")
+ Expected last line: ALL TESTS PASSED
+ Use the current test_app.R. Older copies set the year range as dates and will fail against the current app.R.
+ The test needs all the packages from step 5.
+
+E. IF SOMETHING GOES WRONG
+ - "Data file not found": the working directory is wrong. Repeat step 4.
+ - "there is no package called ...": run install.packages("name") for that package (DT, bslib and plotly are new).
+ - "No data for this selection": not every facility has every series. Swimmers and wash-house washers by facility
+   only cover 1900 to 1917 (swimmers partly to 1924); citywide series cover 1886 to 1961.
+ - "Per 1,000 population needs...": select the Citywide facility and a citywide bathers or washers series.
+ - No tooltip on the chart: hover over a dot (the tooltips are attached to the points, not the lines).
+ - The Facility list is shorter than expected: it only shows facilities with data for the selected series.
+   Clear or change the series to see more.
+ - Any other error: copy the full message from the Console and send it for diagnosis.
+ - Rebuild problems (section G):
+     "Python was not found" on Windows: use  py  instead of  python3  (python3 is a Microsoft Store shortcut that does not run Python).
+     "FileNotFoundError: v1.txt": the text files from step G2 are missing from the folder you are running in. Create them, or cd to the folder that holds them.
+     "ModuleNotFoundError: openpyxl": run  py -m pip install openpyxl
+     "pdftotext is not recognized": install Poppler (see G1), or use the PyMuPDF alternative in G2.
+     Encoding error on a character such as the pound sign: in PowerShell run  $env:PYTHONUTF8=1  and run the script again.
+ - Analysis problems (section I):
+     "ModuleNotFoundError: scipy" (or pandas, numpy, matplotlib): run  py -m pip install pandas numpy scipy matplotlib
+     "FileNotFoundError ... baths_long_merged.csv": run merge_washers.py (G3b) and keep the file in data/clean/ under that name.
+     "FileNotFoundError: v1.txt" (or city_rows2.json, fin_rows.json) from make_discrepancy_log.py: these must be in the scripts folder (G2, G3).
+     Run the analysis scripts from the scripts folder (cd scripts); they find data/clean/ and results/ relative to their own location.
+     "tesseract is not recognized" or "pdftoppm is not recognized" from ocr_score.py: install Tesseract / Poppler and add them to the PATH.
+
+F. FILES IN THE FOLDER
+ Project root (glasgow_baths_project):
+ app.R                          the dashboard
+ test_app.R                     tests for the dashboard
+ ocr_test.R                     Tesseract OCR comparison (needs install.packages(c("pdftools", "tesseract")));
+                                results of the 3-page test are in results/ocr_comparison.csv
+ make_txt.py                    optional PyMuPDF text extraction (alternative to pdftotext; see G2)
+ dataset_list.xlsx              list of datasets, table types and data issues with evidence (for the supervisor)
+ report_pdf_links.txt           links to the six PDF volumes
+ pdf/                           the six PDF volumes
+ rsconnect/                     shinyapps.io deployment settings (created automatically when the app is published)
+ methodology_draft.md, meeting_update.txt   not in this copy of the project
+
+ data/clean/
+ baths_long.csv                 validated values used by the dashboard: 1,029 rows (facility, date, series, value, unit,
+                                check_status, source)
+ baths_long_merged.csv          baths_long.csv plus 245 new wash-house rows: 1,274 rows (see G3b). The analysis scripts
+                                in section I read this file by this name
+ data_exceptions.csv            items still open (see C10); data_exceptions_updated.csv is the same list after the washers merge
+ data_exceptions_updated.csv    exceptions list written by merge_washers.py
+ discrepancy_log.csv            figures printed differently in different reports, with the rule outcome (section I)
+
+ results/                       ocr_comparison.csv and the analysis outputs (section I): washers_corr_*.csv and .png, washers_log_changes.csv,
+                                war_effects.csv, war_summary.csv, new_facilities.csv, ocr_accuracy.csv
+
+ scripts/                       Python scripts and their working files:
+   common.py                    shared settings, imported by the others; do not run it
+   extract_city2.py, extract_fin.py, consensus_all.py, extract_fac.py, build_dataset2.py,
+   build_inventory.py, make_xlsx2.py     extraction, validation and inventory (G3)
+   extract_washers.py, compare_washers.py, merge_washers.py     wash-house washers by establishment (G3b)
+   make_discrepancy_log.py, washers_correlation.py, analysis_war.py, analysis_new_facilities.py, ocr_score.py   analysis (section I)
+   apply_scan_checks.py, scan_checks.csv    values read on the page scans, applied to baths_long_merged.csv (G3b)
+   v1.txt to v6.txt             text of the six volumes (made in G2)
+   *.json, washers_*.csv        intermediate and reconciliation files written by the scripts
+   inventory_table.xlsx         inventory of all six volumes (reports 1900 to 1961)
+
+G. OPTIONAL: REBUILD THE DATA FROM THE PDFs
+ Needs Python 3, openpyxl and Poppler's pdftotext. The scripts read vN.txt from the current folder, so every
+ command below must be run from the one working folder that holds the scripts, the PDFs and the vN.txt files.
+ On Windows use  py  (not python3). On Mac or Linux use  python3.
+
+ 1. One-time installs (Windows PowerShell):
+      py -m pip install openpyxl
+      choco install poppler        (or download the Poppler Windows build and add its bin folder to PATH)
+    Check with:  pdftotext -v
+ 2. Save the six PDF volumes in the working folder together with the scripts. Download links are in
+    report_pdf_links.txt. For each volume N (1 to 6) run:
+      pdftotext -layout <volume N pdf> vN.txt
+    Example:
+      pdftotext -layout Glasgow-Baths-Department-Annual-Reports-1908-1917.pdf v2.txt
+    The -layout option matters: it keeps table rows on one line, which the extraction patterns rely on.
+    pdftotext separates pages with form-feed characters, which common.py uses to split the text into PDF pages.
+    Check that v1.txt to v6.txt now exist in the folder (dir v*.txt).
+    Fallback if Poppler cannot be installed: make_txt.py (needs  py -m pip install pymupdf ). It expects the PDFs
+    in a pdf/ subfolder next to the script, writes v1.txt to v6.txt into a scripts/ subfolder (created if missing),
+    and joins pages with "\f". Copy the six files into the working folder before step 3. Its output does not keep
+    table rows on one line, so results may differ and the CSV files may not match the validated ones.
+ 3. Run in this order (each step needs the output of the one before it):
+      py extract_city2.py        makes city_rows2.json
+      py extract_fin.py          makes fin_rows.json
+      py consensus_all.py        makes city_consensus_all.json
+      py extract_fac.py          makes fac_rows.json
+      py build_dataset2.py       makes baths_long.csv and data_exceptions.csv
+      py build_inventory.py      makes inventory_rows.json
+      py make_xlsx2.py          makes inventory_table.xlsx
+ 3b. Optional, draft: wash-house washers by establishment, reports 1900 to 1927 (volumes 1 to 3 only).
+      py extract_washers.py      reads v1.txt to v6.txt in the current folder (also writes the separate series
+                                 "Washers by machine (wash-house)" from 1925, where machine washing is printed on its own lines) and writes
+                                 washers_by_establishment.csv (years that pass the checks: rows equal to the printed total, or
+                                 within 1% of it. Supervisor's rule: the more recent report's reading is used; where the report
+                                 tables differ by more than 1%, the reading that brings the rows closest to the printed total
+                                 is used and check_status says 'confirm on the scan'),
+                                 washers_reconciliation.csv (every year, with the difference from the printed total)
+                                 washers_open_items.csv (years more than 1% from the printed total: at present 1900 to 1902 and 1928)
+                                 washers_open_rows.csv (the rows read for those years, to compare with the scan)
+    These files are not merged into data/clean/ automatically:
+      py compare_washers.py      compares the draft with baths_long.csv (overlapping rows should be identical; at present 3 differ:
+                                 1903 Bain Square, 1911 Bain Square and Gorbals, where the scan-checked value in baths_long.csv is kept)
+                                 and writes washers_mismatches.csv and washers_new_rows.csv
+      py merge_washers.py        writes baths_long_merged.csv and data_exceptions_updated.csv (originals untouched)
+      Before merge_washers.py check the base file (PowerShell, from the scripts folder):
+          (Import-Csv ..\data\clean\baths_long.csv).Count      must be 1029 (the validated file), or 1274 once the merged file is adopted
+      If it is 939, data/clean/baths_long.csv has been overwritten by the automatic rebuild (scripts\baths_long.csv) and the values
+      checked by hand on the page scans are missing: restore the validated file first. merge_washers.py now stops when the base has
+      fewer than 1,000 rows. Expected output with the validated file:
+          baths_long.csv: 1029 rows; added 245 rows for years [1910, 1912, 1918 to 1927]   and, for apply_scan_checks.py,
+          rows updated: 65; values corrected: 0; rows not found: 0
+      py apply_scan_checks.py    records the values read by eye on the page scans (scan_checks.csv: 1910, 1920 and 1927 so far)
+                                 in baths_long_merged.csv; add rows to scan_checks.csv for further scan checks. Safe to run twice.
+    Check the files, then copy them into data/clean/ (see section I; the analysis scripts read baths_long_merged.csv there). To make the
+    dashboard use the merged data, copy it over data/clean/baths_long.csv, then run test_app.R and redeploy (section H).
+    Do not replace data/clean/ with files from steps 3 above: the validated files contain values read from the
+    page scans that the scripts cannot reproduce.
+ 4. Notes on the last step:
+      make_xlsx2.py calls pdfinfo (part of Poppler) to count PDF pages. 
+ 5. Do NOT copy the rebuilt files over data/clean/. The scripts reproduce only the automatic part of the dataset.
+    A rebuild on 22 October 2026 gave 939 accepted rows, 30 exceptions and 718 inventory rows, while the validated
+    baths_long.csv has 1,029 rows (1,274 after the washers merge) because it also holds values read from the
+    page scans. Keep the validated files. Use the rebuild to check the
+    automatic part and to extract new tables.
+ The scripts write baths_long.csv, data_exceptions.csv and inventory_table.xlsx in the working folder.
+
+H. OPTIONAL: PUBLISH OR UPDATE THE LIVE DASHBOARD (shinyapps.io)
+ 1. One-time: install.packages("rsconnect"), then connect your account. In shinyapps.io open Account > Tokens,
+    click Show > Copy to R Studio, and run the command it gives (rsconnect::setAccountInfo(...)).
+ 2. Install the packages from step A5 locally first, so they are bundled with the app.
+ 3. With the working directory set to the project folder (step A4), run:
+      rsconnect::deployApp(appFiles = c("app.R", "data/clean/baths_long.csv"),
+                           appName = "glasgow-baths-dashboard")
+    Only the app and the data file are uploaded; the PDFs and text files are not needed.
+ 4. Open https://asif-msc-project.shinyapps.io/glasgow-baths-dashboard/ and test: every tab, the per-1,000
+    option, the Facility filter, the CSV download and a phone-sized window.
+ 5. If the live app shows an error, open the shinyapps.io dashboard > Logs.
+
+I. ANALYSIS (Python; run from the scripts folder)
+ Needs Python 3 with pandas, numpy, scipy and matplotlib:
+      py -m pip install pandas numpy scipy matplotlib
+ The scripts read data/clean/baths_long_merged.csv. merge_washers.py and apply_scan_checks.py (G3b) write it in the scripts
+ folder, so run both first and then copy the result into data/clean (PowerShell, from the scripts folder):
+      Copy-Item baths_long_merged.csv ..\data\clean\ -Force
+      Copy-Item data_exceptions_updated.csv ..\data\clean\ -Force
+ If you skip the copy, the analysis scripts use the old merged file. Use  cd scripts  before running.
+ test_app.R now also checks values from the merged data (1910, 1920, 1927), so run it after copying baths_long_merged.csv over
+ data/clean/baths_long.csv (section H).
+ 1. Discrepancy log
+      py make_discrepancy_log.py     writes data/clean/discrepancy_log.csv
+    Needs in scripts/: v1.txt, v2.txt, v3.txt (G2), city_rows2.json and fin_rows.json (G3), and extract_washers.py.
+    The log lists every figure that different reports print with different values: citywide series (all years) and
+    wash-house washers by establishment (1900 to 1927). Rule from the supervisor: a difference of 1% or less (relative to
+    the latest report's figure): take the latest report's figure and record the correction; a larger difference:
+    judge which figure is the printing error, check it on the page scan and keep the record.
+    The log does not change the dataset. Read the columns rule_outcome, note and dataset_check_status.
+    A dataset value with 0 readings was corrected on the page scan.
+ 2. Correlations between establishments and with the citywide total
+      py washers_correlation.py      options: --start 1900 --end 1927 --min-overlap 10
+    Writes to results/: washers_log_changes.csv, washers_corr_pairs.csv, washers_corr_matrix.csv,
+    washers_corr_heatmap.png and washers_corr_citywide.csv.
+    Method: change = ln(value in year t / value in year t-1), only for consecutive years (a missing year breaks the
+    chain). A pair needs at least --min-overlap common years of change. The p-values are not adjusted for the many pairs
+    tested. The citywide total includes the establishment compared, and it jumps in 1913 (boundary change), so the
+    citywide correlation is also given without 1913.
+ 3. Optional: distance between establishments
+    Create data/clean/establishment_locations.csv with the columns facility, lat, lon (decimal degrees; facility names
+    exactly as in baths_long_merged.csv) and run washers_correlation.py again. It then also writes
+    results/washers_corr_distance.csv and prints the Spearman correlation between r and distance.
+    (Tested only with dummy coordinates; no real coordinates are in the project yet.)
+ 4. War effects on citywide bathers and washers
+      py analysis_war.py             writes results/war_effects.csv and results/war_summary.csv
+    Compares 1915-1919 and 1940-1945 with the pre-war years 1914 and 1939 (years ended 31 May), and the mean year-to-year
+    change in war years with the non-war years (z-score). Descriptive only; the 1913 boundary change and the unexplained
+    1918 rise (32%) are not adjusted for.
+ 5. New wash-houses: do they add attendances or take them from existing ones?
+      py analysis_new_facilities.py  writes results/new_facilities.csv
+    For each year in which new establishments first appear (and the year after), the change in the combined washers of the
+    established wash-houses is set against the new establishments' washers (displacement_share). Not a causal estimate.
+ 6. OCR accuracy (Tesseract against the embedded text layer, scored against the scan values in scan_checks.csv)
+      py ocr_score.py                writes results/ocr_accuracy.csv and prints the exact-match counts
+    Needs the PDFs in the pdf folder, Poppler (pdftoppm) and the Tesseract command-line program on the PATH
+    (Windows: install Tesseract, then restart PowerShell). Pages scored: vol 2 pdf p79 (1910) and vol 3 pdf p197 (1927).
+ 7. After adding scan checks or filling further gaps (at present the washers by establishment cover 1900 to 1927; 1928
+    onwards is not extracted): run G3b (merge_washers.py, then apply_scan_checks.py), copy the files to data/clean, then the scripts above.
+
+
+J. PHASE 2 AND 3 ADDITIONS (updated 27 October 2026)
+ Run from the scripts folder, in this order:
+ 1. py build_phase2.py        reads baths_long_merged.csv (ISO dates, 1,274 rows) and writes data/clean/baths_long.csv and baths_long_merged.csv (1,789 rows, 20 series).
+    Adds: 1928 wash-house washers; pond swimmers 1925-1927, 1932, 1956; admission charges (nominal and at 1939 prices); UK consumer price index
+    (data/external/cpi_uk_quarterly_bank_of_england.csv); Scotland West temperature (annual, summer, winter; data/external/Scotland_W_Tmean.txt); and notes in check_status for
+    population 1913, 1922 and 1944 and for citywide washers 1957.
+    Do NOT use an Excel-saved baths_long.csv: it turns dates into dd/mm/yyyy and the app cannot read them.
+ 2. py analysis_phase3.py     -> results/weather_effects.csv, price_events.csv, price_regression.csv (exploratory, see the script header)
+ 3. py analysis_war.py        -> results/war_effects.csv, war_summary.csv (bathers, washers and the number of establishments)
+ 4. py analysis_new_facilities.py -> results/new_facilities.csv, new_facilities_distance.csv (distance from each new wash-house to the existing ones)
+ 5. py analysis_cost.py       -> results/cost_efficiency.csv (expenditure, revenue and deficit per attendance, nominal and at 1939 prices)
+ 6. py geocode_locations.py   (internet needed) fills lat and lon in data/clean/establishment_locations.csv from the geocode_query column; check every hit on a map and
+    delete any you do not trust. 16 of the 25 establishments in the locations file have coordinates.
+    24 of the 25 have wash-house washers (Shettleston opened in 1929 and has none), so 8 of the 24 wash-houses are unlocated: Garngad, Partick, Kingston, Govanhill,
+    Govan (Central), Whiteinch, Cowcaddens, Pollokshaws, i.e. every wash-house opened from 1914. Addresses read from the list of establishments in the reports (vol 4)
+    are in the file for all of them except Partick (Douglas or Purdon Street) and Whiteinch (George or Medwyn Street), where the readings differ: check those two on the
+    page scan and add a geocode_query, then run geocode_locations.py and check every hit on a map. Until then the distance analysis of new openings covers only 1902-1910.
+ 7. py washers_correlation.py -> results/washers_corr_*.csv, heatmap, and the distance analyses (raw and with the citywide change removed)
+ 8. Run test_app.R in R (it expects 1,789 rows and prints ALL TESTS PASSED as its last line), then redeploy the app.
+ Temperature: to use the full Met Office file, replace data/external/Scotland_W_Tmean.txt (keep the 6 header lines) and rerun from step 1.
+ Pond tables after 1927 and wash-house tables after 1928 are not extracted (see the methodology, section 6).
+ 9. py analysis_priority.py   (after steps 4 and 7; needs scipy and matplotlib) -> results/priority_t1_war*.csv/png, priority_t2_weather.csv, priority_t2_pond.csv, priority_t6_cost_summary.csv, priority_t6_cost.png,
+    priority_t5_mantel.csv (permutation test of the distance correlation: labels of the located establishments shuffled 20,000 times, fixed seed), priority_t5_displacement.csv,
+    priority_t5_openings_baseline.csv, priority_t5_distance.png. Weather models use HC1 robust standard errors and give 95% intervals.
