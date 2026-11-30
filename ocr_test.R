@@ -1,4 +1,4 @@
-# OCR comparison for the Glasgow annual report PDFs (part d of the meeting pack)
+# OCR comparison for the Glasgow annual report PDFs
 # Compares three text sources for the same pages:
 #   embedded_text = the text layer already inside the PDF
 #   tess_default  = Tesseract OCR, default settings
