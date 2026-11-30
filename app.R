@@ -1,5 +1,4 @@
 # Glasgow Baths and Wash-houses, 1886 to 1961: time-series explorer
-# Run in R Studio: open this file and click "Run App" (working directory = this folder).
 # Needs: install.packages(c("shiny", "ggplot2", "dplyr", "readr", "DT", "bslib", "plotly"))
 #
 # Data: data/clean/baths_long.csv, columns
